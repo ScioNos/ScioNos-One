@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.svg" width="76" alt=""></p>
 <h1 align="center">ScioNos One</h1>
-<p align="center"><strong>Français</strong> · <a href="README.en.md">English</a> · <a href="https://scionos.ch">ScioNos.ch</a></p>
+<p align="center"><strong>Français</strong> · <a href="README.en.md">English</a> · Publié par <a href="https://scionos.ch">ScioNos</a></p>
 
 ScioNos One permet de discuter avec des modèles d’IA sur votre ordinateur, d’organiser vos conversations en projets et de travailler avec des agents. L’interface est disponible en français et en anglais.
 

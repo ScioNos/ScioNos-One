@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.svg" width="76" alt=""></p>
 <h1 align="center">ScioNos One</h1>
-<p align="center"><a href="README.md">Français</a> · <strong>English</strong> · <a href="https://scionos.ch">ScioNos.ch</a></p>
+<p align="center"><a href="README.md">Français</a> · <strong>English</strong> · Published by <a href="https://scionos.ch">ScioNos</a></p>
 
 ScioNos One lets you chat with AI models on your computer, organize conversations into projects and work with agents. The interface is available in English and French.
 
