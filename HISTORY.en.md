@@ -37,3 +37,9 @@ ScioNos One launched on GitHub with an installer and portable ZIP for Windows x6
 Graphics settings and application information now have separate tabs. A hardware wizard guides device selection, and the French interface includes 109 translated parameter descriptions. The update channel verifies signed manifests for future stable versions and checks downloaded files. Users decide when to run the installer.
 
 [View the public release candidate and downloads](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.2)
+
+## 23 December 2026 · 1.0.0-rc.3 — Windows x64
+
+BigMoeOnEdge 0.58.0 adds NemoChonk support, LoRA controls and improved memory planning. Both Windows downloads include CPU, Vulkan and an optional offline CUDA 13.3 pack. Linux and macOS downloads remain on RC2.
+
+[ScioNos One 1.0.0-rc.3](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3)

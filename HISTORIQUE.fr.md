@@ -37,3 +37,9 @@ ScioNos One paraît sur GitHub pour Windows x64, Linux x86-64 et macOS Apple Sil
 Les paramètres séparent désormais les réglages graphiques des informations sur l’application. L’assistant matériel guide le choix des périphériques. La version française comprend 109 descriptions de paramètres traduites. Le canal de mise à jour vérifie la signature des futurs manifestes stables et l’empreinte des fichiers téléchargés. L’utilisateur lance lui-même l’installation.
 
 [Consulter la préversion publique et ses téléchargements](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.2)
+
+## 23 décembre 2026 · 1.0.0-rc.3 — Windows x64
+
+BigMoeOnEdge 0.58.0 apporte la prise en charge de NemoChonk, le réglage des adaptateurs LoRA et une meilleure planification de la mémoire. Les deux distributions Windows incluent CPU, Vulkan et le pack CUDA 13.3 facultatif hors ligne. Linux et macOS restent en RC2.
+
+[ScioNos One 1.0.0-rc.3](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3)

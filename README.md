@@ -7,16 +7,16 @@
 
 Une fois le modèle téléchargé, vous pouvez l’utiliser hors ligne, sans compte chez un fournisseur d’IA. L’interface est disponible en français et en anglais.
 
-## Télécharger la préversion 1.0.0-rc.2
+## Téléchargements
 
 | Système | Téléchargement | Installation |
 | --- | --- | --- |
-| Windows x64 | [Installateur EXE](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-Windows-x64-setup.exe) | Lancez l’installateur, puis ouvrez ScioNos One depuis le menu Démarrer. |
-| Windows x64 | [Archive portable ZIP](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-Windows-x64.zip) | Extrayez tout le dossier avant de lancer `ScioNos One.exe`. |
-| Linux x86-64 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage) | Rendez le fichier exécutable, puis ouvrez-le. |
-| macOS Apple Silicon | [Image disque DMG](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-macos-arm64.dmg) | Ouvrez l’image et glissez ScioNos One dans Applications. |
+| Windows x64 · RC3 | [Installateur EXE](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64-setup.exe) | Lancez l’installateur, puis ouvrez ScioNos One depuis le menu Démarrer. |
+| Windows x64 · RC3 | [Archive portable ZIP](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64.zip) | Extrayez tout le dossier avant de lancer `ScioNos One.exe`. |
+| Linux x86-64 · RC2 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage) | Rendez le fichier exécutable, puis ouvrez-le. |
+| macOS Apple Silicon · RC2 | [Image disque DMG](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-macos-arm64.dmg) | Ouvrez l’image et glissez ScioNos One dans Applications. |
 
-[Notes de version](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.2) · [Empreintes SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/SHA256SUMS.txt) · [Toutes les versions](https://github.com/ScioNos/ScioNos-One/releases)
+**Windows RC3** · [Notes de version](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3) · [Empreintes SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/SHA256SUMS.txt) · [Toutes les versions](https://github.com/ScioNos/ScioNos-One/releases) · [Linux / macOS RC2 SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/SHA256SUMS.txt)
 
 **Avant l’installation** — Cette version est destinée aux essais. L’installateur Windows n’est pas signé et l’application macOS n’est pas notariée par Apple. Votre système peut afficher un avertissement. Vérifiez l’empreinte du fichier téléchargé avant de l’ouvrir.
 
@@ -71,7 +71,7 @@ Le projet démarre le **28 novembre 2026** sous le nom ScioNos-C. Les premières
 
 Le **17 décembre 2026**, ScioNos-C devient **ScioNos One**. La deuxième version candidate réunit Windows, Linux et macOS dans une même publication et introduit la vérification des futures mises à jour signées.
 
-[Lire l’historique complet, de la première alpha à la RC2 →](HISTORIQUE.fr.md)
+[Lire l’historique complet, de la première alpha à la RC3 →](HISTORIQUE.fr.md)
 
 ## Mises à jour
 
