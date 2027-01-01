@@ -7,32 +7,43 @@
 
 Une fois le modèle téléchargé, vous pouvez l’utiliser hors ligne, sans compte chez un fournisseur d’IA. L’interface est disponible en français et en anglais.
 
-## Téléchargements
+## Téléchargements · ScioNos One 1.0.0
+
+Choisissez le fichier qui correspond à votre ordinateur. L’application utilise le moteur BigMoeOnEdge 0.61.0. Les modèles se téléchargent séparément.
 
 | Système | Téléchargement | Installation |
 | --- | --- | --- |
-| Windows x64 · RC3 | [Installateur EXE](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64-setup.exe) | Lancez l’installateur, puis ouvrez ScioNos One depuis le menu Démarrer. |
-| Windows x64 · RC3 | [Archive portable ZIP](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64.zip) | Extrayez tout le dossier avant de lancer `ScioNos One.exe`. |
-| Linux x86-64 · RC2 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage) | Rendez le fichier exécutable, puis ouvrez-le. |
-| macOS Apple Silicon · RC2 | [Image disque DMG](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-macos-arm64.dmg) | Ouvrez l’image et glissez ScioNos One dans Applications. |
+| Windows x64 | [Installateur EXE](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-Windows-x64-setup.exe) | Lancez l’installateur, puis ouvrez ScioNos One depuis le menu Démarrer. WebView2 est requis. |
+| Linux x86-64 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-linux-x86_64.AppImage) | Rendez le fichier exécutable, puis ouvrez-le. La fenêtre utilise WebKitGTK 4.1. |
+| macOS Apple Silicon | [Image disque DMG](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-macos-arm64.dmg) | Ouvrez l’image et glissez ScioNos One dans Applications. |
 
-**Windows RC3** · [Notes de version](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3) · [Empreintes SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/SHA256SUMS.txt) · [Toutes les versions](https://github.com/ScioNos/ScioNos-One/releases) · [Linux / macOS RC2 SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/SHA256SUMS.txt)
+[Notes de version](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0) · [Empreintes SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/SHA256SUMS.txt) · [Toutes les versions](https://github.com/ScioNos/ScioNos-One/releases)
 
-**Avant l’installation** — Cette version est destinée aux essais. L’installateur Windows n’est pas signé et l’application macOS n’est pas notariée par Apple. Votre système peut afficher un avertissement. Vérifiez l’empreinte du fichier téléchargé avant de l’ouvrir.
+Avant l’installation, comparez l’empreinte SHA-256 du fichier téléchargé à celle qui figure dans `SHA256SUMS.txt`. Si le système affiche un avertissement, vérifiez la provenance du fichier avant de poursuivre.
 
-- **Windows** nécessite WebView2. Le paquet CUDA facultatif est inclus dans les deux téléchargements Windows. Sur un ordinateur compatible, ouvrez **Paramètres → Graphismes** pour l’installer, puis redémarrez le moteur.
-- **Linux** utilise WebKitGTK 4.1 pour la fenêtre native. Pour démarrer depuis un terminal dans le dossier de téléchargement, utilisez les commandes suivantes.
+### Accélération NVIDIA facultative
+
+Un pilote NVIDIA compatible est nécessaire pour utiliser CUDA. Vous pouvez commencer sans ce module.
+
+- **Windows** — Le module est inclus dans l’installateur. Ouvrez **Paramètres → Graphismes** pour l’installer, puis redémarrez le moteur.
+- **Linux** — Téléchargez le [module CUDA pour Linux x86-64](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/scionos-c-cuda-1.0.0-linux-x86_64.tar.gz) en complément de l’AppImage. Fermez ScioNos One et extrayez le contenu de l’archive dans `~/.local/share/scionos-c/backends/cuda/` ou, si vous avez défini `XDG_DATA_HOME`, dans `$XDG_DATA_HOME/scionos-c/backends/cuda/`. Utilisez un dossier vide pour éviter de mélanger les versions. Relancez l’application et vérifiez les périphériques dans **Paramètres → Graphismes**.
+
+### Lancer l’AppImage depuis un terminal
+
+Dans le dossier de téléchargement, exécutez les commandes suivantes.
 
 ```sh
-chmod +x ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage
-./ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage
+chmod +x ScioNos-One-1.0.0-linux-x86_64.AppImage
+./ScioNos-One-1.0.0-linux-x86_64.AppImage
 ```
 
 ## Premier démarrage
 
-1. Ouvrez **Modèles**. Ajoutez le dossier de vos fichiers GGUF ou choisissez un modèle à télécharger depuis Hugging Face. Les modèles sont distribués séparément.
-2. Consultez **Machine** pour voir les ressources disponibles et les estimations du logiciel. Pour un premier essai, conservez la sélection automatique.
-3. Chargez le modèle et ouvrez **Conversations**. Essayez par exemple « Transforme ces notes en compte rendu et distingue les décisions des questions ouvertes. »
+1. Sur l’**Accueil**, cliquez sur **Choisir un modèle local**. Si vous avez déjà un fichier GGUF, cliquez sur **J’ai déjà un fichier de modèle** et sélectionnez son dossier.
+2. Consultez l’espace disque et la mémoire nécessaires. Pour un premier essai, gardez les réglages automatiques. Téléchargez le modèle proposé ou cliquez sur **Charger** dans **Modèles** pour utiliser un fichier existant.
+3. Une fois le modèle prêt, essayez une première question, par exemple « Comment expliquer un arc-en-ciel à un enfant de huit ans en trois phrases ? »
+
+Pour retrouver une configuration qui vous convient, ouvrez **Modèles** ou **Machine**. Vous pouvez consulter les réglages des 24 dernières exécutions et recharger un modèle avec son plan de calcul.
 
 ## Comment utiliser un modèle plus grand que la mémoire disponible ?
 
@@ -61,7 +72,7 @@ Dans **Machine**, vous pouvez comparer les estimations avant de modifier les ré
 | OpenAI Responses | `POST /v1/responses` |
 | Anthropic Messages | `POST /v1/messages` |
 
-**Pour envoyer une conversation à un service distant**, ouvrez **Fournisseurs** et choisissez RouterLab ou ajoutez un service compatible avec OpenAI Chat Completions. Saisissez son adresse de base, les identifiants des modèles et, si nécessaire, votre clé API.
+**Pour envoyer une conversation à un service distant**, ouvrez **RouterLab** ou utilisez **Fournisseurs** pour ajouter un service compatible avec OpenAI Chat Completions. Saisissez son adresse de base, les identifiants des modèles et, si nécessaire, votre clé API.
 
 > **Confidentialité** — Avec un modèle local, le traitement des messages s’effectue sur votre machine. Un fournisseur distant reçoit les messages que vous lui adressez. Les outils externes peuvent aussi communiquer avec leurs propres services, selon les autorisations accordées.
 
@@ -71,11 +82,11 @@ Le projet démarre le **28 novembre 2026** sous le nom ScioNos-C. Les premières
 
 Le **17 décembre 2026**, ScioNos-C devient **ScioNos One**. La deuxième version candidate réunit Windows, Linux et macOS dans une même publication et introduit la vérification des futures mises à jour signées.
 
-[Lire l’historique complet, de la première alpha à la RC3 →](HISTORIQUE.fr.md)
+[Lire l’historique complet, de la première alpha à la version 1.0.0 →](HISTORIQUE.fr.md)
 
 ## Mises à jour
 
-Le canal automatique est réservé aux versions stables. Avant la première publication stable, la vérification dans **Paramètres → À propos** peut échouer. Pour tester une autre préversion, téléchargez-la depuis [GitHub Releases](https://github.com/ScioNos/ScioNos-One/releases).
+Consultez la version installée dans **Paramètres → À propos**. Vous pouvez aussi télécharger la dernière version pour votre système sur [GitHub Releases](https://github.com/ScioNos/ScioNos-One/releases).
 
 ## Signaler un problème
 

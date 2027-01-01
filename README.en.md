@@ -7,32 +7,43 @@
 
 Once you have downloaded a model, you can use it offline without an AI provider account. The interface is available in English and French.
 
-## Downloads
+## Downloads · ScioNos One 1.0.0
+
+Choose the file for your computer. ScioNos One uses BigMoeOnEdge 0.61.0. Models are separate downloads.
 
 | System | Download | Installation |
 | --- | --- | --- |
-| Windows x64 · RC3 | [EXE installer](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64-setup.exe) | Run the installer and open ScioNos One from the Start menu. |
-| Windows x64 · RC3 | [Portable ZIP](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/ScioNos-One-1.0.0-rc.3-Windows-x64.zip) | Extract the entire archive before opening `ScioNos One.exe`. |
-| Linux x86-64 · RC2 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage) | Make the file executable and open it. |
-| macOS Apple Silicon · RC2 | [DMG disk image](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/ScioNos-One-1.0.0-rc.2-macos-arm64.dmg) | Open the disk image and drag ScioNos One into Applications. |
+| Windows x64 | [EXE installer](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-Windows-x64-setup.exe) | Run the installer and open ScioNos One from the Start menu. WebView2 is required. |
+| Linux x86-64 | [AppImage](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-linux-x86_64.AppImage) | Make the file executable and open it. The window uses WebKitGTK 4.1. |
+| macOS Apple Silicon | [DMG disk image](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/ScioNos-One-1.0.0-macos-arm64.dmg) | Open the disk image and drag ScioNos One into Applications. |
 
-**Windows RC3** · [Release notes](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3) · [SHA-256 checksums](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.3/SHA256SUMS.txt) · [All releases](https://github.com/ScioNos/ScioNos-One/releases) · [Linux / macOS RC2 SHA-256](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0-rc.2/SHA256SUMS.txt)
+[Release notes](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/SHA256SUMS.txt) · [All releases](https://github.com/ScioNos/ScioNos-One/releases)
 
-**Before installing** — This release candidate is intended for testing. The Windows installer is unsigned and Apple has not notarized the macOS app. Your system may display a warning. Verify the download against its checksum before opening it.
+Before installing, compare the SHA-256 checksum of your download with the entry in `SHA256SUMS.txt`. If your system displays a warning, verify the origin of the file before proceeding.
 
-- **Windows** requires WebView2. Both Windows downloads include the optional CUDA pack. On a compatible computer, install it under **Settings → Graphics**, then restart the engine.
-- **Linux** uses WebKitGTK 4.1 for the native window. To start from a terminal, run these commands in your download folder.
+### Optional NVIDIA acceleration
+
+CUDA requires a compatible NVIDIA driver. You can get started without this module.
+
+- **Windows** — The installer includes the module. Install it under **Settings → Graphics**, then restart the engine.
+- **Linux** — Download the [CUDA module for Linux x86-64](https://github.com/ScioNos/ScioNos-One/releases/download/v1.0.0/scionos-c-cuda-1.0.0-linux-x86_64.tar.gz) alongside the AppImage. Close ScioNos One and extract the archive contents into `~/.local/share/scionos-c/backends/cuda/` or, if you set `XDG_DATA_HOME`, into `$XDG_DATA_HOME/scionos-c/backends/cuda/`. Start with an empty folder to avoid mixing versions. Reopen the app and check the devices under **Settings → Graphics**.
+
+### Running the AppImage from a terminal
+
+Run these commands in your download folder.
 
 ```sh
-chmod +x ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage
-./ScioNos-One-1.0.0-rc.2-linux-x86_64.AppImage
+chmod +x ScioNos-One-1.0.0-linux-x86_64.AppImage
+./ScioNos-One-1.0.0-linux-x86_64.AppImage
 ```
 
 ## First steps
 
-1. Open **Models**. Add a folder containing GGUF files or choose a model to download from Hugging Face. Models are distributed separately.
-2. Open **Machine** to review available resources and performance estimates. Leave hardware selection on automatic for your first session.
-3. Load the model and open **Conversations**. Try asking, “Turn these notes into meeting minutes. Separate decisions from open questions.”
+1. On **Home**, select **Choose a local model**. If you have a GGUF file, select **I already have a model file** and choose its folder.
+2. Check the disk space and memory required. Keep automatic settings for your first session. Download the suggested model or select **Load** in **Models** to use an existing file.
+3. Once the model is ready, try asking “How would you explain a rainbow to an eight-year-old in three sentences?”
+
+To revisit a configuration that worked for you, open **Models** or **Machine**. You can inspect the last 24 runs and reload a model with its saved compute plan.
 
 ## How can a model run when it is larger than available memory?
 
@@ -61,7 +72,7 @@ In **Machine**, you can compare estimates before changing settings and select wh
 | OpenAI Responses | `POST /v1/responses` |
 | Anthropic Messages | `POST /v1/messages` |
 
-**To send a conversation to a remote service**, open **Providers** and choose RouterLab or add an OpenAI Chat Completions provider. Enter its base URL, model IDs and an API key if required.
+**To send a conversation to a remote service**, open **RouterLab** or use **Providers** to add an OpenAI Chat Completions provider. Enter its base URL, model IDs and an API key if required.
 
 > **Privacy** — When you use a local model, your computer processes the messages. Remote providers receive the messages you route to them. External tools may also contact their own services, depending on the permissions you grant.
 
@@ -71,11 +82,11 @@ The project began on **28 November 2026** as ScioNos-C. Early Windows builds int
 
 On **17 December 2026**, ScioNos-C became **ScioNos One**. The second release candidate brought Windows, Linux and macOS together in one release and introduced signature verification for future updates.
 
-[Read the full history, from the first alpha to RC3 →](HISTORY.en.md)
+[Read the full history, from the first alpha to 1.0.0 →](HISTORY.en.md)
 
 ## Updates
 
-The automatic channel tracks stable releases only. Until the first stable release, the check under **Settings → About** may fail. To try another release candidate, download it from [GitHub Releases](https://github.com/ScioNos/ScioNos-One/releases).
+Check your installed version under **Settings → About**. You can also download the latest installer for your system from [GitHub Releases](https://github.com/ScioNos/ScioNos-One/releases).
 
 ## Report a problem
 

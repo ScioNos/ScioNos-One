@@ -43,3 +43,13 @@ Graphics settings and application information now have separate tabs. A hardware
 BigMoeOnEdge 0.58.0 adds NemoChonk support, LoRA controls and improved memory planning. Both Windows downloads include CPU, Vulkan and an optional offline CUDA 13.3 pack. Linux and macOS downloads remain on RC2.
 
 [ScioNos One 1.0.0-rc.3](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0-rc.3)
+
+## 1 January 2027 · 1.0.0 — First stable release
+
+ScioNos One brings Windows x64, Linux x86-64 and Apple Silicon Macs back together in one release. The Windows installer includes the optional NVIDIA CUDA module. On Linux, the module is a separate download from the AppImage.
+
+From Home, you can choose a local model, open a folder of GGUF files or connect to an online provider. The setup assistant guides you through to your first conversation. Drafts stay separate for each project, agent and destination.
+
+With BigMoeOnEdge 0.61.0, **Models** and **Machine** show the last 24 runs. You can inspect the settings for a run and reload the model with the same compute plan without measuring the hardware again. During a long interactive task, the agent can ask whether to continue and resume with the context already loaded.
+
+[ScioNos One 1.0.0 release notes and downloads](https://github.com/ScioNos/ScioNos-One/releases/tag/v1.0.0)
